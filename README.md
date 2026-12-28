@@ -30,6 +30,7 @@ A curated list of useful iPhone and iPad apps for taking, editing, scanning, imp
 - [ProCamera](https://apps.apple.com/app/id694647259) - Full-featured camera app for manual exposure, video, and low-light shooting.
 - [Camera+](https://apps.apple.com/app/id1313580627) - Long-running camera app with manual shooting and editing features.
 - [Lightroom Camera](https://apps.apple.com/app/id878783582) - Built into Lightroom for DNG capture and immediate editing.
+- [Cambler](https://apps.apple.com/app/id6802260520) ([Google Play](https://play.google.com/store/apps/details?id=com.trappist.cambler)) - On-device camera app with manual ISO/shutter/white-balance controls, Zero-Sharpen rendering, 5 prime-lens profiles, and 39 classic film/CCD camera bodies.
 
 ## Scanning
 
